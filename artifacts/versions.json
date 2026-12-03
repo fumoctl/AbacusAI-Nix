@@ -12,13 +12,13 @@
   },
   "AbacusAI CLI": {
     "x86_64-linux": {
-      "url": "https://static.abacus.ai/cli/releases/2.10.25/abacusai-linux-x64.tar.gz",
-      "hash": "15gk1y99yg815lhi9kbiaibrp8d51np16n7r03vs9pj92166iz1d"
+      "url": "https://static.abacus.ai/cli/releases/2.10.26/abacusai-linux-x64.tar.gz",
+      "hash": "119nckg46z7zvjhip28g5pc6zf3nm2l0lh5jw0h4dksad6y3gnai"
     },
     "aarch64-linux": {
-      "url": "https://static.abacus.ai/cli/releases/2.10.25/abacusai-linux-arm64.tar.gz",
-      "hash": "1mkqdchgxzjqpz6pwq22klakwxmdiadwh22azngclw6hd0yw9x3d"
+      "url": "https://static.abacus.ai/cli/releases/2.10.26/abacusai-linux-arm64.tar.gz",
+      "hash": "0f2vbf6p4xm4cf8z3lz0k4a3922m0nlvppgdf8mhqfkfiprvp8hc"
     },
-    "version": "2.10.25"
+    "version": "2.10.26"
   }
 }
